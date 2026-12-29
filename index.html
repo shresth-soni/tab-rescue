@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tab Rescue · Recover tabs and groups for Chrome</title>
+<meta name="description" content="Save open tabs and groups automatically. Preview, export and restore selected tabs in new windows, all on this device.">
+<meta property="og:image" content="https://shresth-soni.github.io/tab-rescue/assets/review.png">
+<link rel="icon" href="extension/icons/32.png"><link rel="stylesheet" href="extension/style.css">
+<style>
+:root{background:white}
+header{border:none}
+header a{margin-left:auto}
+section{background:#e6edff;padding:60px clamp(18px,5vw,62px) 0;border-radius:26px;overflow:hidden;text-align:center}
+h1{font-size:clamp(36px,5.4vw,68px);letter-spacing:-.045em;line-height:1.08;text-wrap:balance}
+section p{font-size:clamp(17px,2vw,21px);color:#404454;max-width:57ch;margin:20px auto}
+.actions{justify-content:center;margin:28px auto 44px}
+.btn{padding:14px 22px;font-size:16px}
+section img{width:100%;display:block;border-radius:12px 12px 0 0;box-shadow:0 7px 28px #1b24421a}
+article{max-width:72ch;margin:52px auto 20px}
+article li{margin:18px 0;font-size:18px;padding-left:10px}
+footer{border-top:1px solid var(--line);padding:22px 0;display:flex;flex-wrap:wrap;gap:18px}
+@media(max-width:600px){main{padding-top:10px}section{padding-top:38px}.actions{margin-bottom:24px}}
+</style></head>
+<body>
+<header><div class="wrap"><img width="38" height="38" src="extension/icons/48.png" alt=""><strong>Tab Rescue</strong><a href="https://github.com/shresth-soni/tab-rescue">GitHub ↗</a></div></header>
+<main class="wrap">
+<section><h1>Bring back your tab groups.</h1><p>Choose yesterday’s research session and reopen the tabs you need, grouped in new windows. Leave your current workspace in place.</p>
+<div class="actions"><a class="btn primary" href="extension/">Try the demo</a><a class="btn" href="https://github.com/shresth-soni/tab-rescue/releases/latest">Download for Chrome</a></div>
+<a href="extension/"><img src="assets/review.png" alt="Try Tab Rescue with sample data"></a></section>
+<article><h2>How it works</h2><ol><li>Click Tab Rescue with regular web pages open. Choose Save session to keep a named copy.</li><li>Search the timeline by title, domain or group, then untick any tabs you want to skip.</li><li>Restore into new windows or export a JSON backup. HTML links open in a regular browser.</li></ol>
+<p>Only HTTP and HTTPS tabs in normal windows are saved. Private windows, browser settings, unsent form text, history and scroll position are excluded. Recovery starts after the first successful snapshot. Snapshots are checked every five minutes and about 30 seconds after significant changes. Unchanged sets are skipped. Up to 50 automatic snapshots fit alongside named sessions, subject to local storage capacity. A badge with an exclamation point indicates a save failure. Back up important sessions before uninstalling.</p>
+<p><a href="https://github.com/shresth-soni/tab-rescue#install">Installation instructions</a></p></article>
+</main><footer class="wrap">Free and open source <a href="https://github.com/shresth-soni/tab-rescue/blob/main/PRIVACY.md">Privacy</a><a href="https://github.com/shresth-soni/tab-rescue/issues">Feedback</a></footer>
+</body></html>

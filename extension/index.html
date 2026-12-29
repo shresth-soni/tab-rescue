@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tab Rescue · Recover tabs and groups</title>
+<link rel="icon" href="icons/32.png">
+<link rel="stylesheet" href="style.css">
+
+<script type="module" src="app.mjs"></script>
+</head><body>
+<header><div class="wrap">
+<img width="36" height="36" src="icons/48.png" alt=""><strong>Tab Rescue</strong>
+<span id="mode"></span><a hidden id="get" href="https://github.com/shresth-soni/tab-rescue/releases/latest">Get the extension ↗</a>
+</div></header>
+<main class="wrap">
+<h1>Your windows, saved</h1><p>Save a session, find an old tab and restore only what you need.</p>
+<div role="status" id="status"></div>
+<div class="actions">
+<input id="search" type="search" placeholder="Search sessions, tabs or domains" aria-label="Search sessions">
+<button id="import">Import JSON</button><input id="file" type="file" accept=".json" hidden>
+<button class="primary" id="save">+ Save session</button>
+</div>
+<div class="split">
+<aside class="panel"><h2>Timeline</h2><div id="timeline"></div></aside>
+<section class="panel pad"><div id="detail"></div>
+<div class="actions" id="options" hidden>
+<button id="restore" class="primary">Restore selection</button>
+<button id="json">JSON backup</button><button id="html">HTML links</button><button id="remove">Delete</button>
+</div>
+</section>
+</div>
+<p class="note">Up to 50 automatic snapshots, plus saved sessions. Only regular web tabs are included. Restore opens new windows.</p>
+</main></body></html>
